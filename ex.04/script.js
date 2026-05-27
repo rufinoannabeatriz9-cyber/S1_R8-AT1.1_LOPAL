@@ -9,7 +9,6 @@ for (let i = 0; i < vetor.length; i++){
     }
     //includes() → verifica se o valor já existe no vetor.
     //push() → adiciona um novo valor no vetor
-
 }
 alert ("vetor original: "+vetor);
 alert ("vetor sem duplicadas: "+vetorsemduplicadas);
